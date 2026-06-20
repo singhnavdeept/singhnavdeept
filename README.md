@@ -12,7 +12,7 @@ My interests sit at the intersection of **data engineering, machine learning pip
 ### 🛠️ Technology Stack
 
 **Languages**
-`Python` · `C++` · `SQL` · `Bash`
+`Python` · `C++` · `SQL` · `GO`
 
 **Data & ML**
 `GraphRag` . `Agentic Ai` . `Pandas` · `NumPy` · `scikit-learn` · `XGBoost` · `TensorFlow` . 
